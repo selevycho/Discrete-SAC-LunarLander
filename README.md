@@ -5,7 +5,6 @@ A Soft Actor-Critic (SAC) agent for discrete actions that learns to land in the 
 **Result:** average reward of about 260. The environment counts as solved at 200.
 
 <img src="results/lunar_lander_mission.gif" width="420">
-<img src="results/report_SAC_S55_B512_1770254051.png" width="420">
 <img src="results/report_SAC_S55_B512_1770261285.png" width="420">
 
 ## About
