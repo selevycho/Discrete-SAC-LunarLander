@@ -1,0 +1,7 @@
+gymnasium[box2d]
+imageio
+matplotlib
+numpy
+pandas
+seaborn
+torch

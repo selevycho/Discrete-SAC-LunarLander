@@ -1,0 +1,32 @@
+  1) NUM_EPISODES = 1000
+  agent = DiscreteSACAgent(
+        env=env,
+        lr=2e-4,
+       batch_size=512,
+    tau=0.004,
+    target_entropy=0.8,
+    buffer_size=150_000,
+    device=DEVICE
+    )
+
+2) NUM_EPISODES = 1000
+agent = DiscreteSACAgent(
+        env=env,
+        lr=3e-4,
+       batch_size=512, 
+    tau=0.003,
+    target_entropy=0.7,
+    buffer_size=150000,
+    device=DEVICE
+    )
+
+3) NUM_EPISODES = 1000
+  agent = DiscreteSACAgent(
+        env=env,
+        lr=3e-4,
+       batch_size=512,
+            tau=0.005,
+    target_entropy=0.8,
+    buffer_size=70_000,
+    device=DEVICE
+    )

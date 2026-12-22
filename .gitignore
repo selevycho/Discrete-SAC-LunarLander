@@ -1,0 +1,22 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Misc files
+*.md
+*.tex
+
+# Virtual environments
+.venv
+*.lock
+
+# Model files
+*.npz
+*.pt
+
+# Neps files
+neps_runs/
