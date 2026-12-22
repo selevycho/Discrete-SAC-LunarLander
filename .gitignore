@@ -7,7 +7,6 @@ wheels/
 *.egg-info
 
 # Misc files
-*.md
 *.tex
 
 # Virtual environments
